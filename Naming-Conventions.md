@@ -33,8 +33,10 @@ Most rules are in consistency with current conventions
   * Switching constructs are expected to return `nil` if no default clause was supplied.
   * If its variants signal an error or a continuous error as a default behavior, then they are named with "e" or "c" in their head.
 * How to differentiate `do*` and `map*`?
-* "defsomething" vs "define-something"
-  * if there are multiple words coming after `def` then it is preferred to be named `define-***-***`
+* `Xsomething` where X = `def` | `define-`
+  * if there are multiple words coming after X then X = `define`
     * `define-method-combination`
+  * when there is one word after X and it has several accent, X = `define-`
+    * `define-InterFace` `define-ReadTable` `define-ConDition`
   * otherwise just `def` is preferable.
     * `defstruct` `defpattern`
