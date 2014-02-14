@@ -17,7 +17,7 @@ Most rules are in consistency with current conventions
 * +Higher order functions which takes a predicate function must end with "-if"+
   * it's not possible due to `(intersection list1 list2 :test pred)`
 * If the function creates something and returns it, its name must start with "make-"
-  * (How about `vector` and `list`?)
+  * (What about `vector` and `list`?)
   * --guicho-- I don't think it is necessary... Actually there are other conventions (just as vector,list) and they are convenient
 * If the function copies the argument and returns it, its name must start with "copy-"
   * --guicho-- deep copy or shallow copy?
