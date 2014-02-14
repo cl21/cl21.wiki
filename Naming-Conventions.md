@@ -1,10 +1,10 @@
-## Naming convention (in my mind)
- 
+Most rules are in consistency with current conventions
+
 ### Constants & Variables
 
 * Dynamic variables must start and end with "*"
 * Constants must start and end with "+"
-  * This is widely accepted in libraries, but Common Lisp doesn't follow it. (ex. pi)
+  * This is widely accepted in libraries, but it's not followed by Common Lisp (ex. pi)
 
 ### Functions
 
@@ -12,16 +12,27 @@
   * (How about `null` and `atom`?)
 * Destructive functions should start with "n" (ex. `nappend`, `nreverse`)
   * (How about `sort`, `delete`, `mapcan`, `push` and `pop`?)
-* Higher order functions which takes a predicate function must end with "-if"
+    * `push` and `pop` is a macro, so it doesn't apply
+    * `sort` and `delete` should be renamed
+* +Higher order functions which takes a predicate function must end with "-if"+
+  * it's not possible due to `(intersection list1 list2 :test pred)`
 * If the function creates something and returns it, its name must start with "make-"
   * (How about `vector` and `list`?)
+  * ---- I don't think it is necessary... Actually there are other conventions (just as vector,list) and they are convenient
 * If the function copies the argument and returns it, its name must start with "copy-"
+  * ---- deep copy or shallow copy?
 * Type specific functions may start with the type name
-* Functions which take a place as an argument may end with "f" (ex. getf, setf)
+  * so it's gonna be `list-append` etc.
+* Functions which takes a place as an argument may end with "f" (ex. getf, setf)
 
 ### Control Structures
 
 * `case`, `ccase` and `ecase`
-  * How can I describe ... it's obvious.
+  * Switching constructs are expected to return `nil` if no default clause was supplied.
+  * If its variants signal an error or a continuous error as a default behavior, then they are named with "e" or "c" in their head.
 * How to differentiate `do*` and `map*`?
 * "defsomething" vs "define-something"
+  * if there are multiple words coming after `def` then it is preferred to be named `define-***-***`
+    * `define-method-combination`
+  * otherwise just `def` is preferable.
+    * `defstruct` `defpattern`
