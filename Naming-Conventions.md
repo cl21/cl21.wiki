@@ -18,12 +18,12 @@ Most rules are in consistency with current conventions
   * it's not possible due to `(intersection list1 list2 :test pred)`
 * If the function creates something and returns it, its name must start with "make-"
   * (How about `vector` and `list`?)
-  * ---- I don't think it is necessary... Actually there are other conventions (just as vector,list) and they are convenient
+  * --guicho-- I don't think it is necessary... Actually there are other conventions (just as vector,list) and they are convenient
 * If the function copies the argument and returns it, its name must start with "copy-"
-  * ---- deep copy or shallow copy?
+  * --guicho-- deep copy or shallow copy?
 * Type specific functions may start with the type name
   * so it's gonna be `list-append` etc.
-  * what if it takes multiple arguments?
+  * --guicho-- what if it takes multiple arguments?
     * e.g. list/list-append list/vector-append vector/list-append vector/vector-append
 * Functions which takes a place as an argument may end with "f" (ex. getf, setf)
 
