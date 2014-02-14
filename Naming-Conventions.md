@@ -23,6 +23,8 @@ Most rules are in consistency with current conventions
   * ---- deep copy or shallow copy?
 * Type specific functions may start with the type name
   * so it's gonna be `list-append` etc.
+  * what if it takes multiple arguments?
+    * e.g. list/list-append list/vector-append vector/list-append vector/vector-append
 * Functions which takes a place as an argument may end with "f" (ex. getf, setf)
 
 ### Control Structures
