@@ -34,9 +34,9 @@ Most rules are in consistency with current conventions
   * If its variants signal an error or a continuous error as a default behavior, then they are named with "e" or "c" in their head.
 * How to differentiate `do*` and `map*`?
 * `Xsomething` where X = `def` | `define-`
-  * if there are multiple words coming after X then X = `define`
+  * if there are multiple words coming after X then X = `define-`
     * `define-method-combination`
-  * when there is one word after X and it has several accent, X = `define-`
+  * when there is one word after X and it has several accents, X = `define-`
     * `define-InterFace` `define-ReadTable` `define-ConDition`
   * otherwise just `def` is preferable.
     * `defstruct` `defpattern`
