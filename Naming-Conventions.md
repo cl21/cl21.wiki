@@ -9,11 +9,11 @@ Most rules are in consistency with current conventions
 ### Functions
 
 * Functions which returns T or NIL and has no side effects should end with "p" or "-p"
-  * (How about `null` and `atom`?)
+  * (What about `null` and `atom`?)
 * Destructive functions should start with "n" (ex. `nappend`, `nreverse`)
-  * (How about `sort`, `delete`, `mapcan`, `push` and `pop`?)
+  * (What about `sort`, `delete`, `mapcan`, `push` and `pop`?)
     * `push` and `pop` is a macro, so it doesn't apply
-    * `sort` and `delete` should be renamed
+    * `sort` and `delete` should be renamed?
 * +Higher order functions which takes a predicate function must end with "-if"+
   * it's not possible due to `(intersection list1 list2 :test pred)`
 * If the function creates something and returns it, its name must start with "make-"
