@@ -8,7 +8,10 @@ Most rules are in consistency with current conventions
 
 ### Functions
 
-* Functions which returns T or NIL and has no side effects should end with "p" or "-p"
+* Functions which returns T or NIL and has no side effects should end with "p" or "-p".
+  * basically if it is one word it should end with "*word*p"
+  * if it is one word and has several accents, it should end with "*word*-p"
+  * if it consists of multiple words it should end with "*words*-p"
   * (What about `null` and `atom`?)
 * Destructive functions should start with "n" (ex. `nappend`, `nreverse`)
   * (What about `sort`, `delete`, `mapcan`, `push` and `pop`?)
