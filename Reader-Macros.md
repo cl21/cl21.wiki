@@ -50,7 +50,6 @@ This is a shorthand for `lambda`.
 ^(* (sin (1+ %1)) %2) <=> (lambda (x y &rest rest) (declare (ignore rest)) (* (sin (1+ x)) y))
 ```
 
-The specification isn't fixed yet. The discussion is still going at [#35](https://github.com/fukamachi/cl21/issues/35).
 
 ## #(...)
 
