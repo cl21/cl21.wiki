@@ -87,3 +87,21 @@ This is a shorthand for `lambda`.
 ;=> 2
 ;   T
 ```
+
+## #`
+
+#`` (backquote) is a reader macro to run external commands. It is defined in `cl21.process`.
+
+```common-lisp
+(use-package :cl21.process)
+
+#`ls -l`
+;=> "total 0
+;   drwxrwxrwt    5 root         wheel   170 Nov  1 18:00 Shared
+;   drwxr-xr-x+ 174 nitro_idiot  staff  5916 Mar  5 21:41 nitro_idiot
+;   "
+;   ""
+;   0
+```
+
+you can also use `run-process`.
